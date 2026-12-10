@@ -24,7 +24,7 @@
     "typescript": "~5.6.2",
     "vite": "^6.4.2",
     "vite-plugin-vuetify": "^2.0.4",
-    "vue-tsc": "^2.2.0",
+    "vue-tsc": "^3.4.1",
     "vuetify": "^3.7.6"
   }
 }
